@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+.env
+
+# Data (Generated synthetic data should not be committed)
+data/*.csv
+# Exception: Keep the directory structure itself (optional)
+!data/.gitkeep
+
+# IDE & OS Metadata
+.DS_Store
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
+# Note: config.toml is usually safe to commit, but secrets must be ignored.
+
+# Logs
+*.log
+
+# Unit Test / Coverage reports
+.coverage
+htmlcov/
